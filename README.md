@@ -18,4 +18,4 @@ I'm a junior software engineering student at King Fahd University of Petroleum &
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/omar-alamri-b49345363)
+[LinkedIn](https://www.linkedin.com/in/omar-alamri-swe)
